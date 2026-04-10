@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetScan AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🐾 PetScan AI</h1>
+        <p>Upload your pet image and get instant insights</p>
+
+        <!-- Upload Section -->
+        <div class="upload-box">
+            <input type="file" id="imageInput" accept="image/*">
+            <button onclick="uploadImage()">Scan Pet</button>
+        </div>
+
+        <!-- Image Preview -->
+        <div class="preview">
+            <img id="previewImage" src="" alt="Preview" style="display:none;">
+        </div>
+
+        <!-- Result Section -->
+        <div id="result" class="result-box" style="display:none;">
+            <h2>Results</h2>
+            <p><strong>Breed:</strong> <span id="breed"></span></p>
+            <p><strong>Confidence:</strong> <span id="confidence"></span>%</p>
+            <p><strong>Health Score:</strong> <span id="health"></span></p>
+            <p><strong>Disease:</strong> <span id="disease"></span></p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
